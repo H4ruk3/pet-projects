@@ -37,3 +37,7 @@ A selection of projects across various areas of the IT sector.
 ## other sql expirience
 
 Дополнительные практические работы с SQL. Изучение оптимизации запросов, транзакций, представлений и разграничения прав пользователей в реляционных базах данных.
+
+## OCR Gemma-4-E2B compare and quantization
+
+Эксперименты с дообучением и квантованием Gemma-4-E2B для распознавания текста, сравнением качества OCR и подготовкой материалов для Kaggle.
